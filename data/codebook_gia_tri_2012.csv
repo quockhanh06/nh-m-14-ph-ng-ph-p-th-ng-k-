@@ -1,0 +1,103 @@
+﻿Tên biến,Mã,Nhãn,N,% trong số hợp lệ,% có trọng số,Ghi chú
+region,1,Seoul,1273,21.3,20.7,
+region,2,Busan,334,5.6,7.1,
+region,3,Daegu,312,5.2,4.9,
+region,4,Incheon,359,6.0,5.6,
+region,5,Gwangju,186,3.1,3.0,
+region,6,Daejeon,193,3.2,3.9,
+region,7,Ulsan,158,2.6,2.4,
+region,8,Gyeonggi,1244,20.8,23.2,
+region,9,Gangwon,183,3.1,3.0,
+region,10,Chungbuk,162,2.7,2.0,
+region,11,Chungnam,238,4.0,4.4,
+region,12,Jeonbuk,251,4.2,3.3,
+region,13,Jeonnam,252,4.2,3.4,
+region,14,Gyeongbuk,368,6.1,5.5,
+region,15,Gyeongnam,349,5.8,6.2,
+region,16,Jeju,128,2.1,1.3,
+region,(trống),Thiếu dữ liệu,0,0.0% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+town_t,1,"Dong (phường, đô thị)",4756,79.4,81.1,
+town_t,2,"Eup/Myeon (thị trấn/xã, nông thôn)",1234,20.6,18.9,
+town_t,(trống),Thiếu dữ liệu,0,0.0% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+sex,1,Nam,2505,41.8,49.3,
+sex,2,Nữ,3485,58.2,50.7,
+sex,(trống),Thiếu dữ liệu,0,0.0% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+incm,1,Thấp,1468,24.9,27.7,
+incm,2,Trung bình thấp,1478,25.1,25.7,
+incm,3,Trung bình cao,1459,24.8,23.9,
+incm,4,Cao,1486,25.2,22.7,
+incm,(trống),Thiếu dữ liệu,99,1.7% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+ho_incm,1,Thấp,1138,19.3,15.2,
+ho_incm,2,Trung bình thấp,1534,26.0,26.8,
+ho_incm,3,Trung bình cao,1542,26.2,28.8,
+ho_incm,4,Cao,1677,28.5,29.2,
+ho_incm,(trống),Thiếu dữ liệu,99,1.7% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+edu,1,Tiểu học trở xuống,1443,25.8,18.0,
+edu,2,Trung học cơ sở,601,10.7,9.7,
+edu,3,Trung học phổ thông,1871,33.5,40.6,
+edu,4,Đại học trở lên,1677,30.0,31.8,
+edu,(trống),Thiếu dữ liệu,398,6.6% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+occp,1,"Quản lý, chuyên gia và nhân viên liên quan",723,12.9,15.1,
+occp,2,Nhân viên văn phòng,454,8.1,9.0,
+occp,3,Dịch vụ và bán hàng,656,11.7,14.2,
+occp,4,"Nông, lâm, ngư nghiệp lành nghề",432,7.7,5.3,
+occp,5,"Thợ thủ công, vận hành máy và lắp ráp",482,8.6,11.9,
+occp,6,Lao động giản đơn,502,9.0,8.4,
+occp,7,"Không có việc làm (nội trợ, sinh viên...)",2338,41.8,36.2,
+occp,(trống),Thiếu dữ liệu,403,6.7% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_Q_EX,1,Trong vòng 1 tháng,402,6.9,5.8,
+E_Q_EX,2,Hơn 1 tháng đến 1 năm,1591,27.2,24.8,
+E_Q_EX,3,Hơn 1 năm đến 3 năm,945,16.1,16.1,
+E_Q_EX,4,Từ 3 năm trở lên,1293,22.1,22.0,
+E_Q_EX,5,Chưa bao giờ,1627,27.8,31.3,
+E_Q_EX,(trống),Thiếu dữ liệu,132,2.2% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_Q_SUN,1,Dưới 2 giờ,3976,68.0,66.9,
+E_Q_SUN,2,2 đến dưới 5 giờ,1286,22.0,23.8,
+E_Q_SUN,3,Từ 5 giờ trở lên,589,10.1,9.3,
+E_Q_SUN,(trống),Thiếu dữ liệu,139,2.3% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_Q_FAM,1,Có,1206,20.6,21.7,
+E_Q_FAM,0,Không,4652,79.4,78.3,
+E_Q_FAM,(trống),Thiếu dữ liệu,132,2.2% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_PEO,1,Có,957,16.8,13.0,
+E_PEO,0,Không,4742,83.2,87.0,
+E_PEO,(trống),Thiếu dữ liệu,291,4.9% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_DES_dg,1,Có,767,13.5,11.4,
+E_DES_dg,0,Không,4931,86.5,88.6,
+E_DES_dg,(trống),Thiếu dữ liệu,292,4.9% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_DES_ds,1,Có,1226,21.6,19.5,
+E_DES_ds,0,Không,4458,78.4,80.5,
+E_DES_ds,(trống),Thiếu dữ liệu,306,5.1% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_VS_MYO,0,Không,2971,53.8,46.6,
+E_VS_MYO,1,Có,2548,46.2,53.4,
+E_VS_MYO,(trống),Thiếu dữ liệu,471,7.9% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_VS_HYPER,0,Không,4501,81.6,87.6,
+E_VS_HYPER,1,Có,1018,18.4,12.4,
+E_VS_HYPER,(trống),Thiếu dữ liệu,471,7.9% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_VS_AST,0,Không,1690,30.6,34.8,
+E_VS_AST,1,Có,3829,69.4,65.2,
+E_VS_AST,(trống),Thiếu dữ liệu,471,7.9% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+E_VS_TY,0,Không,3299,58.2,70.4,
+E_VS_TY,1,Có,2368,41.8,29.6,
+E_VS_TY,(trống),Thiếu dữ liệu,323,5.4% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+khomat_cd_hoac_tc,0,Không (cả chẩn đoán và triệu chứng đều không),4335,76.3,78.9,
+khomat_cd_hoac_tc,1,Có (chẩn đoán hoặc triệu chứng),1349,23.7,21.1,
+khomat_cd_hoac_tc,(trống),Thiếu dữ liệu,306,5.1% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+khomat_4nhom,0,Không,4335,76.3,78.9,
+khomat_4nhom,1,Chỉ có triệu chứng,582,10.2,9.7,
+khomat_4nhom,2,Chỉ được chẩn đoán,122,2.1,1.6,
+khomat_4nhom,3,Cả chẩn đoán và triệu chứng,644,11.3,9.8,
+khomat_4nhom,(trống),Thiếu dữ liệu,307,5.1% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+nhom_tuoi,1,19-29,664,11.1,18.9,
+nhom_tuoi,2,30-39,1016,17.0,20.2,
+nhom_tuoi,3,40-49,1019,17.0,21.4,
+nhom_tuoi,4,50-59,1136,19.0,18.7,
+nhom_tuoi,5,60-69,1054,17.6,10.7,
+nhom_tuoi,6,70 trở lên,1101,18.4,10.1,
+nhom_tuoi,(trống),Thiếu dữ liệu,0,0.0% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
+nhom_tuoi_nhan,19-29,19-29,664,11.1,18.9,
+nhom_tuoi_nhan,30-39,30-39,1016,17.0,20.2,
+nhom_tuoi_nhan,40-49,40-49,1019,17.0,21.4,
+nhom_tuoi_nhan,50-59,50-59,1136,19.0,18.7,
+nhom_tuoi_nhan,60-69,60-69,1054,17.6,10.7,
+nhom_tuoi_nhan,70+,70 trở lên,1101,18.4,10.1,
+nhom_tuoi_nhan,(trống),Thiếu dữ liệu,0,0.0% tổng số dòng,,Gồm cả mã gốc 'không áp dụng' và 'không trả lời' đã đổi thành trống
